@@ -1,0 +1,8 @@
+streamlit
+polars
+openpyxl
+langchain-openai
+langchain-core
+python-dotenv
+plotly
+fpdf2
